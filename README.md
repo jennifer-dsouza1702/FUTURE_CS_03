@@ -50,12 +50,4 @@ test API using Node.js scripts in VS Code.
 ---
 
 ## Files in This Repository
-- `API_Security_Risk_Analysis.pdf` — Full report
-- `screenshots/` — Terminal output evidence (Figures 1–5)
-
----
-
-## References
-- OWASP API Security Top 10: https://owasp.org/API-Security/
-- JSONPlaceholder: https://jsonplaceholder.typicode.com
-- API Security Checklist: https://github.com/shieldfy/API-Security-Checklist
+- [API Security Risk Analysis.pdf](https://github.com/user-attachments/files/27489287/API.Security.Risk.Analysis.pdf)
